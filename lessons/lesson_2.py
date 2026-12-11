@@ -1,16 +1,18 @@
 """Наследование"""
 
 # Родительский класс, суперкласс, предок
-class Car:
-    def __init__(self, marka, color):
-        self.marka = marka
-        self.color = color
+# class Car:
+#     def __init__(self, marka, color):
+#         self.marka = marka
+#         self.color = color
+#
+#     def drive_to(self, destination):
+#         print(f'Машина марки {self.marka} едет в сторону {destination}')
+#
+#     def change_color(self, new_color):
+#         self.color = new_color
 
-    def drive_to(self, destination):
-        print(f'Машина марки {self.marka} едет в сторону {destination}')
-
-    def change_color(self, new_color):
-        self.color = new_color
+from lessons.lesson_1 import Car
 
 
 # Дочерние классы, потомки, подкласс
